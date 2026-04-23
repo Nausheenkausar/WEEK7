@@ -1,0 +1,21 @@
+import pandas as pd
+
+# List
+data = [10, 20, 30, 40]
+
+# Series
+s = pd.Series(data)
+
+print(s)
+import pandas as pd
+
+# Dictionary
+data = {
+    "Name": ["A", "B", "C"],
+    "Age": [20, 21, 22]
+}
+
+# DataFrame
+df = pd.DataFrame(data)
+
+print(df)
